@@ -1,6 +1,12 @@
 import logging
 import asyncio
-from .tools import mcp
+import sys
+import os
+
+# Add the parent directory to sys.path to enable absolute imports
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+
+from email_checker.tools import mcp
 
 # Set up logging
 logger = logging.getLogger(__name__)
